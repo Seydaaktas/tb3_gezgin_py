@@ -1,0 +1,18 @@
+bes_nokta_gezgin:
+  ros__parameters:
+    use_sim_time: true
+    baslangic_pozu_ayarla: true
+    baslangic_x: -2.0
+    baslangic_y: -0.5
+    baslangic_yaw: 0.0
+    nokta_isimleri:
+      - "Nokta 1 (Guney-Bati Koridoru)"
+      - "Nokta 2 (Guney-Dogu Meydani)"
+      - "Nokta 3 (Dogu Uc Bolgesi)"
+      - "Nokta 4 (Kuzey-Dogu Koridoru)"
+      - "Nokta 5 (Kuzey-Bati Meydani)"
+    noktalar_x: [-0.55, 0.55, 1.80, 0.55, -0.55]
+    noktalar_y: [-1.65, -0.55, 0.00, 1.65, 0.55]
+    noktalar_yaw: [0.0, 1.57, 1.57, 3.14, -1.57]
+    nokta_bekleme_sn: 1.0
+    zaman_asimi_sn: 120.0
